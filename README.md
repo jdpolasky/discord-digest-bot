@@ -113,7 +113,7 @@ Either way, the model id is a config value. Nothing is hardcoded, so you pick th
 
 ## Setup
 
-1. Clone or download this repo.
+1. Clone or download this repo from https://github.com/jdpolasky/discord-digest-bot.
 2. Install dependencies (for the default Anthropic writer): `pip install -r requirements.txt`.
 3. Copy `config.example.json` to `config.json` and fill in your values (see the config reference below).
 4. Put your Discord bot token in `./secrets/discord_token.txt` or set the `DISCORD_BOT_TOKEN` environment variable.
